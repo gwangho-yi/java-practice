@@ -34,6 +34,7 @@ public class Main {
         Box<String> stringBox = new Box<>(); // Box<String>로 선언해도
         Box stringRowBox = stringBox; // 최종적으로 Row Type에 선언
         stringRowBox.set(8);
+        stringRowBox.set("sdsd");
 
         System.out.println(numbers.get(0));
         System.out.println(stringRowBox.get());
